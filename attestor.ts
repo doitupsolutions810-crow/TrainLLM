@@ -1,4 +1,4 @@
-import { blake3 } from 'blake3';
+import { hash as blake3 } from 'blake3';
 import path from 'path';
 import { ensureDirSync, writeJsonFileSync } from './utils/fs';
 import { generateOrLoadKeyPair, signData } from './utils/crypto';
