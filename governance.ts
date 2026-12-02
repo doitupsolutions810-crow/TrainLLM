@@ -1,4 +1,4 @@
-import { blake3 } from 'blake3';
+import { hash as blake3 } from 'blake3';
 import { verifySignature } from './utils/crypto';
 
 export function authorize(att: any, action: string) {
