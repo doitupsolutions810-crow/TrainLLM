@@ -1,6 +1,6 @@
 import fs from 'fs';
 import path from 'path';
-import { blake3 } from 'blake3';
+import { hash as blake3 } from 'blake3';
 import { Attestation } from './types';
 
 export function createGenesis(): Attestation {
