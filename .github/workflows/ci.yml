@@ -26,6 +26,9 @@ jobs:
       - name: Install root deps
         run: npm ci
 
+      - name: Build TypeScript
+        run: npm run build
+
       - name: Run root tests
         run: npm test
 
