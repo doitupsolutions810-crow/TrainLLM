@@ -4,7 +4,7 @@ import {
   platformEventKeyId,
   signPlatformEventBody,
   verifyPlatformEventBody,
-} from '../../src/utils/platform-event-v1';
+} from '../platform-event-v1';
 
 function keyPair() {
   const pair = generateKeyPairSync('ed25519');
